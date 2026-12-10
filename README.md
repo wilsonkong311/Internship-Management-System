@@ -4,5 +4,8 @@
 - Supported HR workflows for posting internship opportunities and reviewing resumes, and supervisor workflows for monitoring students’
 internship status.
 
-run dotnet build .\ITS_Group20.sln --configuration Debug
-Start-Process .\bin\Debug\DBtest.exe in terminal
+run in terminal:
+dotnet build .\ITS_Group20.sln --configuration Debug
+Start-Process .\bin\Debug\DBtest.exe 
+
+
