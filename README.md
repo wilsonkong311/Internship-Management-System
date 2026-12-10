@@ -5,7 +5,5 @@
 internship status.
 
 run in terminal:
-SqlLocalDB.exe stop MSSQLLocalDB -k
-dotnet build .\ITS_Group20.sln --configuration Debug
-
+Start-Process -FilePath ".\bin\Debug\DBtest.exe"
 
