@@ -6,6 +6,6 @@ internship status.
 
 run in terminal:
 dotnet build .\ITS_Group20.sln --configuration Debug
-Start-Process .\bin\Debug\DBtest.exe 
+Start-Process -FilePath ".\bin\Debug\DBtest.exe"
 
 
