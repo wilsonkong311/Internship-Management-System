@@ -7,3 +7,4 @@ internship status.
 run in terminal:
 Start-Process -FilePath ".\bin\Debug\DBtest.exe"
 
+Place folder program folder in your C:
